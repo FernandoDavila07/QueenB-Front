@@ -1,0 +1,34 @@
+<section class="search-section">
+  <div class="search-field">
+    <label>Embarque</label>
+    <input type="text" placeholder="Origem">
+  </div>
+  
+  <button class="swap-button"><i class="fa-solid fa-right-left"></i></button>
+  
+  <div class="search-field">
+    <label>Destino</label>
+    <input type="text" placeholder="Destino">
+  </div>
+  
+  <div class="search-field" style="position: relative;">
+    <label>Filtros</label>
+  
+    <div class="custom-select-box" (click)="toggleDropdown()">
+      <span>{{ selectedFilter }}</span>
+      <i class="fa-solid fa-chevron-down"></i>
+    </div>
+
+    <ul class="custom-options" [class.open]="isDropdownOpen">
+      <li *ngFor="let option of filterOptions" (click)="selectFilter(option)">
+        {{ option }}
+      </li>
+    </ul>
+  </div>
+
+  <button class="btn-search">Mostrar rota</button>
+</section>
+
+<section class="map-section">
+  <div id="map"></div>
+</section>
