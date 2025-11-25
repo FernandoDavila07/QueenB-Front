@@ -10,6 +10,7 @@ import { HomeComponent } from './pages/home/home.component';
 // As "Telas" (Filhos)
 import { HomepageComponent } from './pages/homepage/homepage.component'; // A que você criou
 import { GerRotasComponent } from './pages/ger-rotas/ger-rotas.component';
+import { AeroportosComponent } from './pages/aeroportos/aeroportos.component'; // 1. IMPORTE O COMPONENTE
 
 import { PerfilComponent } from './pages/perfil/perfil.component';
 
@@ -27,6 +28,8 @@ export const routes: Routes = [
         
         // Rota filha (quando a URL for /home/rotas)
         { path: 'rotas', component: GerRotasComponent },
+
+        { path: 'aeroportos', component: AeroportosComponent },
         
 
         { path: 'perfil', component: PerfilComponent }
